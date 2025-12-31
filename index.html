@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px; 
+            background-color: #f0f0f0;
+            line-height: 1.6;
+            min-height: 200vh; 
+            position: relative;
+        }
+
+        .block {
+            padding: 15px;
+            border: 1px solid #00000033;
+            box-shadow: 2px 2px 5px #00000033;
+            font-weight: bold;
+            color: #333;
+            box-sizing: border-box; 
+            margin-bottom: 10px; 
+            position: relative; 
+        }
+
+        .block-title {
+            position: absolute;
+            top: 5px;
+            left: 5px;
+            font-size: 0.8em;
+            text-align: left;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .static-block {
+            width: 120px;
+            height: 120px;
+            background-color: #7bc3db; 
+            margin-left: 470px; 
+        }
+
+        .static-block.static-2 {
+            margin-bottom: 30px; 
+        }
+
+        .relative-block {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            margin-left: 500px;
+            z-index: 1;
+        }
+
+        .relative-block.relative-1 {
+            background-color: #8cf38c; 
+            top: 0;
+            left: 0;
+        }
+
+        .relative-block.relative-2 {
+            background-color: #e4929e; 
+            top: -40px;
+            left: 40px;
+            z-index: 2;
+        }
+
+        .z-index-block {
+            position: absolute;
+            font-size: 1.2em;
+        }
+
+        .z-index-block.z-index-red {
+            width: 250px;
+            height: 200px;
+            background-color: #cf5c82;
+            color: white;
+            top: 100px;
+            left: 750px;
+            z-index: 5;
+        }
+
+        .z-index-block.z-index-teal {
+            width: 220px;
+            height: 180px;
+            background-color: #35caac; 
+            top: 160px;
+            left: 830px;
+            z-index: 4;
+        }
+
+        .fixed-block-top-right {
+            width: 130px;
+            height: 130px;
+            background-color: #e8fc0e; 
+            position: fixed;
+            top: 20px;
+            right: 390px;
+            z-index: 10; 
+        }
+
+        .new-section-container {
+            background-color: #d3d3d3; 
+            width: 500px;
+            height: 400px;
+            position: absolute; 
+            top: 500px; 
+            left: 500px;
+            z-index: 0; 
+            padding: 20px;
+            box-shadow: inset 2px 2px 5px #0000004d;
+            border: 1px solid #00000066;
+            margin-top: 50px; 
+        }
+
+        .new-section-container .block {
+            position: absolute;
+            box-shadow: 3px 3px 7px #0000004d;
+        }
+
+        .new-section-container .absolute-1 {
+            width: 120px;
+            height: 120px;
+            background-color: #ff8c00; 
+            color: white;
+            top: 50px;
+            left: 80px;
+            z-index: 3;
+        }
+
+        .new-section-container .absolute-2 {
+            width: 150px;
+            height: 150px;
+            background-color: #82d9fb; 
+            top: 90px;
+            left: 130px;
+            z-index: 2;
+        }
+
+        .new-section-container .absolute-3 {
+            width: 180px;
+            height: 180px;
+            background-color: #640264; 
+            color: white;
+            top: 130px;
+            left: 190px;
+            z-index: 1;
+        }
+
+        .fixed-block-bottom-left {
+            width: 130px;
+            height: 130px;
+            background-color: #ffa500; 
+            color: white;
+            position: fixed;
+            bottom: 20px;
+            left: 500px;
+            z-index: 11;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="block static-block static-1">
+        <div class="block-title">Static</div>
+    </div>
+    <div class="block static-block static-2">
+        <div class="block-title">Static</div>
+    </div>
+
+    <div class="block relative-block relative-1">
+        <div class="block-title">Relative 1</div>
+    </div>
+    <div class="block relative-block relative-2">
+        <div class="block-title">Relative 2</div>
+    </div>
+
+    <div class="block z-index-block z-index-red">
+        <div class="block-title">Z-Index 5</div>
+    </div>
+    <div class="block z-index-block z-index-teal">
+        <div class="block-title">Z-Index 4</div>
+    </div>
+
+    <div class="block fixed-block-top-right">
+        <div class="block-title">Fixed Top-Right</div>
+    </div>
+
+    <div style="height: 400px;"></div>
+
+    <div class="new-section-container">
+        <div class="block absolute-1">
+            <div class="block-title">Absolute 1</div>
+        </div>
+        <div class="block absolute-2">
+            <div class="block-title">Absolute 2</div>
+        </div>
+        <div class="block absolute-3">
+            <div class="block-title">Absolute 3</div>
+        </div>
+    </div>
+
+    <div class="block fixed-block-bottom-left">
+        <div class="block-title">Fixed Bottom-Left</div>
+    </div>
+
+</body>
+</html>
